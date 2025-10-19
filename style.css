@@ -1,0 +1,27 @@
+﻿
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TechTrio Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Welcome to TechTrio!</h1>
+  <p>This is our first website built in 5 hours!</p>
+</body>
+</html>
+button {
+  background-color: #0077cc;   / Blue background /
+  color: black;                / Black text /
+  border: none;                / No border /
+  padding: 10px 20px;          / Space inside the button /
+  margin: 10px;                / Space around the button /
+  font-size: 16px;             / Text size /
+  cursor: pointer;             / Pointer on hover /
+  border-radius: 5px;          / Rounded corners /
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #005fa3;   / Slightly darker blue on hover /
+}
